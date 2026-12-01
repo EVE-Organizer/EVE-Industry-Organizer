@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:44:26.563Z",
+  "generatedAt": "2026-12-01T22:05:42.601Z",
   "blueprints": [
     {
       "blueprintTypeId": 879,
@@ -199755,15 +199755,23 @@
         },
         {
           "typeId": 30252,
-          "quantity": 30
+          "quantity": 20
         },
         {
           "typeId": 30019,
-          "quantity": 90
+          "quantity": 60
         },
         {
           "typeId": 30024,
-          "quantity": 90
+          "quantity": 60
+        },
+        {
+          "typeId": 30021,
+          "quantity": 100
+        },
+        {
+          "typeId": 30254,
+          "quantity": 100
         },
         {
           "typeId": 30304,
@@ -199772,14 +199780,6 @@
         {
           "typeId": 30305,
           "quantity": 100
-        },
-        {
-          "typeId": 30021,
-          "quantity": 150
-        },
-        {
-          "typeId": 30254,
-          "quantity": 150
         }
       ],
       "requiredSkills": {
@@ -199830,15 +199830,23 @@
         },
         {
           "typeId": 30252,
-          "quantity": 150
+          "quantity": 100
         },
         {
           "typeId": 30019,
-          "quantity": 450
+          "quantity": 300
         },
         {
           "typeId": 30024,
-          "quantity": 450
+          "quantity": 300
+        },
+        {
+          "typeId": 30021,
+          "quantity": 500
+        },
+        {
+          "typeId": 30254,
+          "quantity": 500
         },
         {
           "typeId": 30304,
@@ -199847,14 +199855,6 @@
         {
           "typeId": 30305,
           "quantity": 500
-        },
-        {
-          "typeId": 30021,
-          "quantity": 750
-        },
-        {
-          "typeId": 30254,
-          "quantity": 750
         }
       ],
       "requiredSkills": {
@@ -199905,15 +199905,23 @@
         },
         {
           "typeId": 30252,
-          "quantity": 750
+          "quantity": 500
         },
         {
           "typeId": 30019,
-          "quantity": 2250
+          "quantity": 1500
         },
         {
           "typeId": 30024,
-          "quantity": 2250
+          "quantity": 1500
+        },
+        {
+          "typeId": 30021,
+          "quantity": 2500
+        },
+        {
+          "typeId": 30254,
+          "quantity": 2500
         },
         {
           "typeId": 30304,
@@ -199922,14 +199930,6 @@
         {
           "typeId": 30305,
           "quantity": 2500
-        },
-        {
-          "typeId": 30021,
-          "quantity": 3750
-        },
-        {
-          "typeId": 30254,
-          "quantity": 3750
         }
       ],
       "requiredSkills": {
@@ -199980,15 +199980,23 @@
         },
         {
           "typeId": 30252,
-          "quantity": 30
+          "quantity": 20
         },
         {
           "typeId": 30019,
-          "quantity": 90
+          "quantity": 60
         },
         {
           "typeId": 30024,
-          "quantity": 90
+          "quantity": 60
+        },
+        {
+          "typeId": 30021,
+          "quantity": 100
+        },
+        {
+          "typeId": 30254,
+          "quantity": 100
         },
         {
           "typeId": 30304,
@@ -199997,14 +200005,6 @@
         {
           "typeId": 30305,
           "quantity": 100
-        },
-        {
-          "typeId": 30021,
-          "quantity": 150
-        },
-        {
-          "typeId": 30254,
-          "quantity": 150
         }
       ],
       "requiredSkills": {
@@ -200055,15 +200055,23 @@
         },
         {
           "typeId": 30252,
-          "quantity": 150
+          "quantity": 100
         },
         {
           "typeId": 30019,
-          "quantity": 450
+          "quantity": 300
         },
         {
           "typeId": 30024,
-          "quantity": 450
+          "quantity": 300
+        },
+        {
+          "typeId": 30021,
+          "quantity": 500
+        },
+        {
+          "typeId": 30254,
+          "quantity": 500
         },
         {
           "typeId": 30304,
@@ -200072,14 +200080,6 @@
         {
           "typeId": 30305,
           "quantity": 500
-        },
-        {
-          "typeId": 30021,
-          "quantity": 750
-        },
-        {
-          "typeId": 30254,
-          "quantity": 750
         }
       ],
       "requiredSkills": {
@@ -200130,15 +200130,23 @@
         },
         {
           "typeId": 30252,
-          "quantity": 750
+          "quantity": 500
         },
         {
           "typeId": 30019,
-          "quantity": 2250
+          "quantity": 1500
         },
         {
           "typeId": 30024,
-          "quantity": 2250
+          "quantity": 1500
+        },
+        {
+          "typeId": 30021,
+          "quantity": 2500
+        },
+        {
+          "typeId": 30254,
+          "quantity": 2500
         },
         {
           "typeId": 30304,
@@ -200147,14 +200155,6 @@
         {
           "typeId": 30305,
           "quantity": 2500
-        },
-        {
-          "typeId": 30021,
-          "quantity": 3750
-        },
-        {
-          "typeId": 30254,
-          "quantity": 3750
         }
       ],
       "requiredSkills": {
@@ -200205,15 +200205,23 @@
         },
         {
           "typeId": 30252,
-          "quantity": 30
+          "quantity": 20
         },
         {
           "typeId": 30019,
-          "quantity": 90
+          "quantity": 60
         },
         {
           "typeId": 30024,
-          "quantity": 90
+          "quantity": 60
+        },
+        {
+          "typeId": 30021,
+          "quantity": 100
+        },
+        {
+          "typeId": 30254,
+          "quantity": 100
         },
         {
           "typeId": 30304,
@@ -200222,14 +200230,6 @@
         {
           "typeId": 30305,
           "quantity": 100
-        },
-        {
-          "typeId": 30021,
-          "quantity": 150
-        },
-        {
-          "typeId": 30254,
-          "quantity": 150
         }
       ],
       "requiredSkills": {
@@ -200280,15 +200280,23 @@
         },
         {
           "typeId": 30252,
-          "quantity": 150
+          "quantity": 100
         },
         {
           "typeId": 30019,
-          "quantity": 450
+          "quantity": 300
         },
         {
           "typeId": 30024,
-          "quantity": 450
+          "quantity": 300
+        },
+        {
+          "typeId": 30021,
+          "quantity": 500
+        },
+        {
+          "typeId": 30254,
+          "quantity": 500
         },
         {
           "typeId": 30304,
@@ -200297,14 +200305,6 @@
         {
           "typeId": 30305,
           "quantity": 500
-        },
-        {
-          "typeId": 30021,
-          "quantity": 750
-        },
-        {
-          "typeId": 30254,
-          "quantity": 750
         }
       ],
       "requiredSkills": {
@@ -200355,15 +200355,23 @@
         },
         {
           "typeId": 30252,
-          "quantity": 750
+          "quantity": 500
         },
         {
           "typeId": 30019,
-          "quantity": 2250
+          "quantity": 1500
         },
         {
           "typeId": 30024,
-          "quantity": 2250
+          "quantity": 1500
+        },
+        {
+          "typeId": 30021,
+          "quantity": 2500
+        },
+        {
+          "typeId": 30254,
+          "quantity": 2500
         },
         {
           "typeId": 30304,
@@ -200372,14 +200380,6 @@
         {
           "typeId": 30305,
           "quantity": 2500
-        },
-        {
-          "typeId": 30021,
-          "quantity": 3750
-        },
-        {
-          "typeId": 30254,
-          "quantity": 3750
         }
       ],
       "requiredSkills": {
