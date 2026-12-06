@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:47:40.879Z",
+  "generatedAt": "2026-12-06T12:45:37.736Z",
   "regions": [
     {
       "regionId": 11000001,
@@ -104,12 +104,12 @@
       "regionId": 10000054,
       "name": "Aridia",
       "securityClass": "highsec",
-      "buildSystemId": 30004253,
-      "buildSystemName": "Pahineh",
-      "buildSystemSecurity": 0.751878,
+      "buildSystemId": 30004251,
+      "buildSystemName": "Mishi",
+      "buildSystemSecurity": 0.714664,
       "costIndex": 0.0014,
       "reactionCostIndex": 0.0014,
-      "marketSystemId": 30004253
+      "marketSystemId": 30004251
     },
     {
       "regionId": 11000004,
@@ -636,7 +636,7 @@
       "buildSystemName": "XF-TQL",
       "buildSystemSecurity": -0.011665,
       "costIndex": 0.0014,
-      "reactionCostIndex": 0.0344,
+      "reactionCostIndex": 0.034,
       "marketSystemId": 30004552
     },
     {
@@ -1251,7 +1251,7 @@
       "buildSystemId": 30100000,
       "buildSystemName": "Zarzakh",
       "buildSystemSecurity": -1,
-      "costIndex": 0.0314,
+      "costIndex": 0.0312,
       "reactionCostIndex": 0.0014,
       "marketSystemId": 30100000
     }
