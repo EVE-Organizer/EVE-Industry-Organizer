@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:28:04.113Z",
+  "generatedAt": "2026-12-08T15:02:00.952Z",
   "blueprints": [
     {
       "blueprintTypeId": 879,
@@ -201459,6 +201459,1058 @@
       "productIconUrl": "https://images.evetech.net/types/98142/icon?size=32",
       "productRenderUrl": "https://images.evetech.net/types/98142/render?size=128",
       "copyTime": 9600
+    },
+    {
+      "blueprintTypeId": 98753,
+      "productTypeId": 98707,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 2295,
+          "quantity": 1
+        },
+        {
+          "typeId": 34,
+          "quantity": 8071
+        },
+        {
+          "typeId": 35,
+          "quantity": 7488
+        },
+        {
+          "typeId": 36,
+          "quantity": 219
+        },
+        {
+          "typeId": 37,
+          "quantity": 2
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Shield Hardener",
+      "bpIconUrl": "https://images.evetech.net/types/98753/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98707/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98707/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98754,
+      "productTypeId": 98708,
+      "productQuantity": 1,
+      "manufacturingTime": 900,
+      "materials": [
+        {
+          "typeId": 11277,
+          "quantity": 1
+        },
+        {
+          "typeId": 34,
+          "quantity": 13467
+        },
+        {
+          "typeId": 35,
+          "quantity": 8383
+        },
+        {
+          "typeId": 36,
+          "quantity": 570
+        },
+        {
+          "typeId": 37,
+          "quantity": 18
+        },
+        {
+          "typeId": 38,
+          "quantity": 3
+        },
+        {
+          "typeId": 39,
+          "quantity": 16
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Armor Hardener",
+      "bpIconUrl": "https://images.evetech.net/types/98754/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98708/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98708/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98755,
+      "productTypeId": 98709,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 12709,
+          "quantity": 1
+        },
+        {
+          "typeId": 40,
+          "quantity": 4
+        },
+        {
+          "typeId": 34,
+          "quantity": 840
+        },
+        {
+          "typeId": 35,
+          "quantity": 183
+        },
+        {
+          "typeId": 36,
+          "quantity": 470
+        },
+        {
+          "typeId": 37,
+          "quantity": 4
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Target Painter",
+      "bpIconUrl": "https://images.evetech.net/types/98755/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98709/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98709/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98756,
+      "productTypeId": 98710,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 1977,
+          "quantity": 1
+        },
+        {
+          "typeId": 40,
+          "quantity": 2
+        },
+        {
+          "typeId": 34,
+          "quantity": 949
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Tracking Computer",
+      "bpIconUrl": "https://images.evetech.net/types/98756/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98710/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98710/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98757,
+      "productTypeId": 98711,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 35788,
+          "quantity": 1
+        },
+        {
+          "typeId": 40,
+          "quantity": 2
+        },
+        {
+          "typeId": 34,
+          "quantity": 949
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Missile Guidance Computer",
+      "bpIconUrl": "https://images.evetech.net/types/98757/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98711/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98711/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98758,
+      "productTypeId": 98712,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 526,
+          "quantity": 1
+        },
+        {
+          "typeId": 34,
+          "quantity": 862
+        },
+        {
+          "typeId": 35,
+          "quantity": 792
+        },
+        {
+          "typeId": 36,
+          "quantity": 529
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Stasis Web",
+      "bpIconUrl": "https://images.evetech.net/types/98758/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98712/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98712/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98759,
+      "productTypeId": 98713,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 3528,
+          "quantity": 1
+        },
+        {
+          "typeId": 34,
+          "quantity": 2271
+        },
+        {
+          "typeId": 35,
+          "quantity": 1063
+        },
+        {
+          "typeId": 36,
+          "quantity": 906
+        },
+        {
+          "typeId": 37,
+          "quantity": 1
+        },
+        {
+          "typeId": 38,
+          "quantity": 4
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Armor Repair Unit",
+      "bpIconUrl": "https://images.evetech.net/types/98759/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98713/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98713/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98760,
+      "productTypeId": 98714,
+      "productQuantity": 1,
+      "manufacturingTime": 900,
+      "materials": [
+        {
+          "typeId": 10836,
+          "quantity": 1
+        },
+        {
+          "typeId": 35,
+          "quantity": 1327
+        },
+        {
+          "typeId": 36,
+          "quantity": 481
+        },
+        {
+          "typeId": 37,
+          "quantity": 113
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Shield Booster",
+      "bpIconUrl": "https://images.evetech.net/types/98760/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98714/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98714/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98761,
+      "productTypeId": 98715,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 10838,
+          "quantity": 1
+        },
+        {
+          "typeId": 36,
+          "quantity": 1327
+        },
+        {
+          "typeId": 37,
+          "quantity": 481
+        },
+        {
+          "typeId": 38,
+          "quantity": 113
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Shield Booster",
+      "bpIconUrl": "https://images.evetech.net/types/98761/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98715/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98715/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98762,
+      "productTypeId": 98716,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 577,
+          "quantity": 1
+        },
+        {
+          "typeId": 40,
+          "quantity": 2
+        },
+        {
+          "typeId": 34,
+          "quantity": 242
+        },
+        {
+          "typeId": 35,
+          "quantity": 148
+        },
+        {
+          "typeId": 36,
+          "quantity": 569
+        },
+        {
+          "typeId": 39,
+          "quantity": 2
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Capacitor Booster",
+      "bpIconUrl": "https://images.evetech.net/types/98762/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98716/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98716/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98763,
+      "productTypeId": 98717,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 12056,
+          "quantity": 1
+        },
+        {
+          "typeId": 34,
+          "quantity": 3818
+        },
+        {
+          "typeId": 35,
+          "quantity": 3477
+        },
+        {
+          "typeId": 36,
+          "quantity": 3
+        },
+        {
+          "typeId": 37,
+          "quantity": 2
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Propulsion Module",
+      "bpIconUrl": "https://images.evetech.net/types/98763/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98717/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98717/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98764,
+      "productTypeId": 98718,
+      "productQuantity": 1,
+      "manufacturingTime": 2700,
+      "materials": [
+        {
+          "typeId": 3538,
+          "quantity": 1
+        },
+        {
+          "typeId": 34,
+          "quantity": 4662
+        },
+        {
+          "typeId": 35,
+          "quantity": 1857
+        },
+        {
+          "typeId": 36,
+          "quantity": 1027
+        },
+        {
+          "typeId": 37,
+          "quantity": 44
+        },
+        {
+          "typeId": 38,
+          "quantity": 51
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Armor Repair Unit",
+      "bpIconUrl": "https://images.evetech.net/types/98764/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98718/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98718/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98765,
+      "productTypeId": 98719,
+      "productQuantity": 1,
+      "manufacturingTime": 2700,
+      "materials": [
+        {
+          "typeId": 10840,
+          "quantity": 1
+        },
+        {
+          "typeId": 37,
+          "quantity": 1327
+        },
+        {
+          "typeId": 38,
+          "quantity": 481
+        },
+        {
+          "typeId": 39,
+          "quantity": 228
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Shield Booster",
+      "bpIconUrl": "https://images.evetech.net/types/98765/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98719/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98719/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98766,
+      "productTypeId": 98720,
+      "productQuantity": 1,
+      "manufacturingTime": 2700,
+      "materials": [
+        {
+          "typeId": 3576,
+          "quantity": 1
+        },
+        {
+          "typeId": 34,
+          "quantity": 1677
+        },
+        {
+          "typeId": 35,
+          "quantity": 561
+        },
+        {
+          "typeId": 36,
+          "quantity": 488
+        },
+        {
+          "typeId": 37,
+          "quantity": 404
+        },
+        {
+          "typeId": 38,
+          "quantity": 6
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Capacitor Booster",
+      "bpIconUrl": "https://images.evetech.net/types/98766/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98720/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98720/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98767,
+      "productTypeId": 98721,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 1973,
+          "quantity": 1
+        },
+        {
+          "typeId": 34,
+          "quantity": 5030
+        },
+        {
+          "typeId": 35,
+          "quantity": 78
+        },
+        {
+          "typeId": 37,
+          "quantity": 2
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Sensor Booster",
+      "bpIconUrl": "https://images.evetech.net/types/98767/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98721/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98721/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98768,
+      "productTypeId": 98722,
+      "productQuantity": 1,
+      "manufacturingTime": 2700,
+      "materials": [
+        {
+          "typeId": 12066,
+          "quantity": 1
+        },
+        {
+          "typeId": 34,
+          "quantity": 19884
+        },
+        {
+          "typeId": 35,
+          "quantity": 8922
+        },
+        {
+          "typeId": 36,
+          "quantity": 1113
+        },
+        {
+          "typeId": 37,
+          "quantity": 49
+        },
+        {
+          "typeId": 38,
+          "quantity": 24
+        },
+        {
+          "typeId": 39,
+          "quantity": 4
+        },
+        {
+          "typeId": 40,
+          "quantity": 2
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Propulsion Module",
+      "bpIconUrl": "https://images.evetech.net/types/98768/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98722/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98722/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98749,
+      "productTypeId": 98723,
+      "productQuantity": 1,
+      "manufacturingTime": 3000,
+      "materials": [
+        {
+          "typeId": 25601,
+          "quantity": 25
+        },
+        {
+          "typeId": 25604,
+          "quantity": 25
+        },
+        {
+          "typeId": 25600,
+          "quantity": 30
+        },
+        {
+          "typeId": 25603,
+          "quantity": 30
+        },
+        {
+          "typeId": 25605,
+          "quantity": 30
+        },
+        {
+          "typeId": 25606,
+          "quantity": 30
+        },
+        {
+          "typeId": 25599,
+          "quantity": 60
+        },
+        {
+          "typeId": 25597,
+          "quantity": 75
+        },
+        {
+          "typeId": 30252,
+          "quantity": 100
+        },
+        {
+          "typeId": 30019,
+          "quantity": 300
+        },
+        {
+          "typeId": 30024,
+          "quantity": 300
+        },
+        {
+          "typeId": 30021,
+          "quantity": 500
+        },
+        {
+          "typeId": 30254,
+          "quantity": 500
+        },
+        {
+          "typeId": 30304,
+          "quantity": 500
+        },
+        {
+          "typeId": 30305,
+          "quantity": 500
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1,
+        "Synchronization Rigging": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Rig Synchronizer",
+      "bpIconUrl": "https://images.evetech.net/types/98749/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98723/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98723/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98750,
+      "productTypeId": 98724,
+      "productQuantity": 1,
+      "manufacturingTime": 4500,
+      "materials": [
+        {
+          "typeId": 25601,
+          "quantity": 125
+        },
+        {
+          "typeId": 25604,
+          "quantity": 125
+        },
+        {
+          "typeId": 25600,
+          "quantity": 150
+        },
+        {
+          "typeId": 25603,
+          "quantity": 150
+        },
+        {
+          "typeId": 25605,
+          "quantity": 150
+        },
+        {
+          "typeId": 25606,
+          "quantity": 150
+        },
+        {
+          "typeId": 25599,
+          "quantity": 300
+        },
+        {
+          "typeId": 25597,
+          "quantity": 375
+        },
+        {
+          "typeId": 30252,
+          "quantity": 500
+        },
+        {
+          "typeId": 30019,
+          "quantity": 1500
+        },
+        {
+          "typeId": 30024,
+          "quantity": 1500
+        },
+        {
+          "typeId": 30021,
+          "quantity": 2500
+        },
+        {
+          "typeId": 30254,
+          "quantity": 2500
+        },
+        {
+          "typeId": 30304,
+          "quantity": 2500
+        },
+        {
+          "typeId": 30305,
+          "quantity": 2500
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1,
+        "Synchronization Rigging": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Rig Synchronizer",
+      "bpIconUrl": "https://images.evetech.net/types/98750/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98724/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98724/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98751,
+      "productTypeId": 98725,
+      "productQuantity": 1,
+      "manufacturingTime": 6000,
+      "materials": [
+        {
+          "typeId": 98723,
+          "quantity": 1
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1,
+        "Synchronization Rigging": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Rig Synchronizer",
+      "bpIconUrl": "https://images.evetech.net/types/98751/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98725/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98725/render?size=128"
+    },
+    {
+      "blueprintTypeId": 98752,
+      "productTypeId": 98726,
+      "productQuantity": 1,
+      "manufacturingTime": 9000,
+      "materials": [
+        {
+          "typeId": 98724,
+          "quantity": 1
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1,
+        "Synchronization Rigging": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Rig Synchronizer",
+      "bpIconUrl": "https://images.evetech.net/types/98752/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98726/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98726/render?size=128"
+    },
+    {
+      "blueprintTypeId": 99056,
+      "productTypeId": 98816,
+      "productQuantity": 1,
+      "manufacturingTime": 2700,
+      "materials": [
+        {
+          "typeId": 40,
+          "quantity": 2
+        },
+        {
+          "typeId": 39,
+          "quantity": 4
+        },
+        {
+          "typeId": 38,
+          "quantity": 24
+        },
+        {
+          "typeId": 37,
+          "quantity": 49
+        },
+        {
+          "typeId": 36,
+          "quantity": 1113
+        },
+        {
+          "typeId": 35,
+          "quantity": 8922
+        },
+        {
+          "typeId": 34,
+          "quantity": 19884
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Propulsion Module",
+      "bpIconUrl": "https://images.evetech.net/types/99056/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98816/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98816/render?size=128"
+    },
+    {
+      "blueprintTypeId": 99057,
+      "productTypeId": 98823,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 37,
+          "quantity": 2
+        },
+        {
+          "typeId": 36,
+          "quantity": 219
+        },
+        {
+          "typeId": 35,
+          "quantity": 7488
+        },
+        {
+          "typeId": 34,
+          "quantity": 8071
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Shield Hardener",
+      "bpIconUrl": "https://images.evetech.net/types/99057/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98823/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98823/render?size=128"
+    },
+    {
+      "blueprintTypeId": 99055,
+      "productTypeId": 98824,
+      "productQuantity": 1,
+      "manufacturingTime": 900,
+      "materials": [
+        {
+          "typeId": 37,
+          "quantity": 1
+        },
+        {
+          "typeId": 38,
+          "quantity": 4
+        },
+        {
+          "typeId": 35,
+          "quantity": 88
+        },
+        {
+          "typeId": 36,
+          "quantity": 369
+        },
+        {
+          "typeId": 34,
+          "quantity": 538
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Tracking Enhancer",
+      "bpIconUrl": "https://images.evetech.net/types/99055/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98824/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98824/render?size=128"
+    },
+    {
+      "blueprintTypeId": 99054,
+      "productTypeId": 98825,
+      "productQuantity": 1,
+      "manufacturingTime": 900,
+      "materials": [
+        {
+          "typeId": 34,
+          "quantity": 234
+        },
+        {
+          "typeId": 35,
+          "quantity": 3413
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Overdrive Injector System",
+      "bpIconUrl": "https://images.evetech.net/types/99054/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98825/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98825/render?size=128"
+    },
+    {
+      "blueprintTypeId": 99051,
+      "productTypeId": 98826,
+      "productQuantity": 1,
+      "manufacturingTime": 900,
+      "materials": [
+        {
+          "typeId": 38,
+          "quantity": 4
+        },
+        {
+          "typeId": 36,
+          "quantity": 29
+        },
+        {
+          "typeId": 35,
+          "quantity": 64
+        },
+        {
+          "typeId": 34,
+          "quantity": 916
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Shield Extender",
+      "bpIconUrl": "https://images.evetech.net/types/99051/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98826/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98826/render?size=128"
+    },
+    {
+      "blueprintTypeId": 99052,
+      "productTypeId": 98827,
+      "productQuantity": 1,
+      "manufacturingTime": 900,
+      "materials": [
+        {
+          "typeId": 37,
+          "quantity": 6
+        },
+        {
+          "typeId": 36,
+          "quantity": 179
+        },
+        {
+          "typeId": 35,
+          "quantity": 456
+        },
+        {
+          "typeId": 34,
+          "quantity": 1890
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Shield Extender",
+      "bpIconUrl": "https://images.evetech.net/types/99052/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98827/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98827/render?size=128"
+    },
+    {
+      "blueprintTypeId": 99053,
+      "productTypeId": 98828,
+      "productQuantity": 1,
+      "manufacturingTime": 1800,
+      "materials": [
+        {
+          "typeId": 36,
+          "quantity": 181
+        },
+        {
+          "typeId": 35,
+          "quantity": 2769
+        },
+        {
+          "typeId": 34,
+          "quantity": 3383
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Shield Extender",
+      "bpIconUrl": "https://images.evetech.net/types/99053/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98828/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98828/render?size=128"
+    },
+    {
+      "blueprintTypeId": 99058,
+      "productTypeId": 98831,
+      "productQuantity": 1,
+      "manufacturingTime": 900,
+      "materials": [
+        {
+          "typeId": 2109,
+          "quantity": 1
+        }
+      ],
+      "requiredSkills": {
+        "Industry": 1
+      },
+      "tier": "faction",
+      "kind": "manufacturing",
+      "productGroup": "Weapon Disruptor",
+      "bpIconUrl": "https://images.evetech.net/types/99058/bp?size=32",
+      "productIconUrl": "https://images.evetech.net/types/98831/icon?size=32",
+      "productRenderUrl": "https://images.evetech.net/types/98831/render?size=128"
     },
     {
       "blueprintTypeId": 98846,

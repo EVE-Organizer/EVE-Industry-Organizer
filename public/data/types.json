@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:28:04.113Z",
+  "generatedAt": "2026-12-08T15:02:00.952Z",
   "types": [
     {
       "typeId": 18,
@@ -104278,6 +104278,525 @@
       "bpIconUrl": "https://images.evetech.net/types/98143/bp?size=32"
     },
     {
+      "typeId": 98707,
+      "name": "Cryonic Thermal Shield Hardener",
+      "group": "Shield Hardener",
+      "category": "Module",
+      "volume": 5,
+      "mass": 10000,
+      "description": "Boosts shield resistance against thermal damage.\n\nPenalty: Using more than one type of this module, or similar modules that affect the same resistance type, will result in a penalty to the boost you get on that type of resistance.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98707/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98707/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98707/bp?size=32"
+    },
+    {
+      "typeId": 98708,
+      "name": "Cryonic Thermal Armor Hardener",
+      "group": "Armor Hardener",
+      "category": "Module",
+      "volume": 5,
+      "mass": 1,
+      "description": "An enhanced version of the standard Thermal armor plating. Uses advanced magnetic field generators to strengthen the Nanobot Plating integrity.\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98708/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98708/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98708/bp?size=32"
+    },
+    {
+      "typeId": 98709,
+      "name": "Cryonic Target Painter",
+      "group": "Target Painter",
+      "category": "Module",
+      "volume": 5,
+      "description": "A targeting subsystem that projects an electronic \"Tag\" on the target thus making it easier to target and hit.\n\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98709/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98709/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98709/bp?size=32"
+    },
+    {
+      "typeId": 98710,
+      "name": "Cryonic Tracking Computer",
+      "group": "Tracking Computer",
+      "category": "Module",
+      "volume": 5,
+      "description": "By predicting the trajectory of targets, it helps to boost the tracking speed and range of turrets. This module can be loaded with scripts to increase its effectiveness in certain areas.\n\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98710/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98710/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98710/bp?size=32"
+    },
+    {
+      "typeId": 98711,
+      "name": "Cryonic Missile Guidance Computer",
+      "group": "Missile Guidance Computer",
+      "category": "Module",
+      "volume": 5,
+      "description": "By predicting the trajectory of targets, it helps to boost the precision and range of missiles. This module can be loaded with scripts to increase its effectiveness in certain areas.\n\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98711/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98711/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98711/bp?size=32"
+    },
+    {
+      "typeId": 98712,
+      "name": "Cryonic Stasis Webifier",
+      "group": "Stasis Web",
+      "category": "Module",
+      "volume": 5,
+      "description": "Reduces the maximum speed of a ship by employing micro energy streams which effectively entangle the target temporarily, thereby slowing it down.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98712/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98712/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98712/bp?size=32"
+    },
+    {
+      "typeId": 98713,
+      "name": "Cryonic Medium Armor Repairer",
+      "group": "Armor Repair Unit",
+      "category": "Module",
+      "volume": 10,
+      "mass": 500,
+      "description": "This module uses nano-assemblers to repair damage done to the armor of the ship.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98713/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98713/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98713/bp?size=32"
+    },
+    {
+      "typeId": 98714,
+      "name": "Cryonic Medium Shield Booster",
+      "group": "Shield Booster",
+      "category": "Module",
+      "volume": 10,
+      "description": "Expends energy to provide a quick boost in shield strength.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98714/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98714/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98714/bp?size=32"
+    },
+    {
+      "typeId": 98715,
+      "name": "Cryonic Large Shield Booster",
+      "group": "Shield Booster",
+      "category": "Module",
+      "volume": 25,
+      "description": "Expends energy to provide a quick boost in shield strength.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98715/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98715/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98715/bp?size=32"
+    },
+    {
+      "typeId": 98716,
+      "name": "Cryonic Medium Capacitor Booster",
+      "group": "Capacitor Booster",
+      "category": "Module",
+      "volume": 10,
+      "description": "Provides a quick injection of power into the capacitor.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98716/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98716/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98716/bp?size=32"
+    },
+    {
+      "typeId": 98717,
+      "name": "Cryonic 10MN Afterburner",
+      "group": "Propulsion Module",
+      "category": "Module",
+      "volume": 5,
+      "description": "Gives a boost to the maximum velocity of the ship when activated. The thrust that boosts the ship, and the corresponding maximum velocity bonus, are limited by the mass of the ship that uses this module.\n\nNote: Usually fit on Cruisers and Battlecruisers.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98717/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98717/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98717/bp?size=32"
+    },
+    {
+      "typeId": 98718,
+      "name": "Cryonic Large Armor Repairer",
+      "group": "Armor Repair Unit",
+      "category": "Module",
+      "volume": 50,
+      "mass": 500,
+      "description": "This module uses nano-assemblers to repair damage done to the armor of the ship.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98718/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98718/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98718/bp?size=32"
+    },
+    {
+      "typeId": 98719,
+      "name": "Cryonic X-Large Shield Booster",
+      "group": "Shield Booster",
+      "category": "Module",
+      "volume": 50,
+      "description": "Expends energy to provide a quick boost in shield strength.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98719/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98719/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98719/bp?size=32"
+    },
+    {
+      "typeId": 98720,
+      "name": "Cryonic Heavy Capacitor Booster",
+      "group": "Capacitor Booster",
+      "category": "Module",
+      "volume": 20,
+      "description": "Provides a quick injection of power into the capacitor.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98720/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98720/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98720/bp?size=32"
+    },
+    {
+      "typeId": 98721,
+      "name": "Cryonic Sensor Booster",
+      "group": "Sensor Booster",
+      "category": "Module",
+      "volume": 5,
+      "description": "Gives an increase to targeting range, scan resolution and sensor strength. This module can be loaded with scripts to increase its effectiveness in certain areas.\n\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98721/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98721/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98721/bp?size=32"
+    },
+    {
+      "typeId": 98722,
+      "name": "Cryonic 100MN Afterburner",
+      "group": "Propulsion Module",
+      "category": "Module",
+      "volume": 5,
+      "description": "Gives a boost to the maximum velocity of the ship when activated. The thrust that boosts the ship, and the corresponding maximum velocity bonus, are limited by the mass of the ship that uses this module.\n\nNote: Usually fit on Battleships.\n\nDeveloped independently by Verity Enhancements, Cryonic modules are particularly effective when overloaded.\n\nOnly one Cryonic module of each type can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98722/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98722/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98722/bp?size=32"
+    },
+    {
+      "typeId": 98723,
+      "name": "Medium Cryonic Synchronizer",
+      "group": "Rig Synchronizer",
+      "category": "Module",
+      "volume": 5,
+      "mass": 200,
+      "description": "Developed independently by Verity Enhancements, this rig improves the overload bonus of Cryonic modules. By integrating the pathways between other Cryonic modules, it increases their performance for each module fitted up to a maximum of four modules.\n\nOnly one Cryonic Synchronizer can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98723/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98723/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98723/bp?size=32"
+    },
+    {
+      "typeId": 98724,
+      "name": "Large Cryonic Synchronizer",
+      "group": "Rig Synchronizer",
+      "category": "Module",
+      "volume": 5,
+      "mass": 200,
+      "description": "Developed independently by Verity Enhancements, this rig improves the overload bonus of Cryonic modules. By integrating the pathways between other Cryonic modules, it increases their performance for each module fitted up to a maximum of four modules.\n\nOnly one Cryonic Synchronizer can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98724/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98724/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98724/bp?size=32"
+    },
+    {
+      "typeId": 98725,
+      "name": "Kattar's Modified Medium Cryonic Synchronizer",
+      "group": "Rig Synchronizer",
+      "category": "Module",
+      "volume": 5,
+      "mass": 200,
+      "description": "Modified by the anonymous whistleblower known only as Yoiul Kattar, this rig is based on the original Verity Enhancements design. This rig improves the overload bonus of Cryonic modules. By integrating the pathways between other Cryonic modules, it increases their performance for each module fitted up to a maximum of four modules.\n\nKattar’s modifications further build on the foundations of Verity Enhancements’ research into metaliminal storms. This rig reduces the heat damage incurred from overloading Cryonic modules while further increasing their overload performance.\n\nOnly one Cryonic Synchronizer can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98725/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98725/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98725/bp?size=32"
+    },
+    {
+      "typeId": 98726,
+      "name": "Kattar's Modified Large Cryonic Synchronizer",
+      "group": "Rig Synchronizer",
+      "category": "Module",
+      "volume": 5,
+      "mass": 200,
+      "description": "Modified by the anonymous whistleblower known only as Yoiul Kattar, this rig is based on the original Verity Enhancements design. This rig improves the overload bonus of Cryonic modules. By integrating the pathways between other Cryonic modules, it increases their performance for each module fitted up to a maximum of four modules.\n\nKattar’s modifications further build on the foundations of Verity Enhancements’ research into metaliminal storms. This rig reduces the heat damage incurred from overloading Cryonic modules while further increasing their overload performance.\n\nOnly one Cryonic Synchronizer can be fitted at a time.",
+      "iconUrl": "https://images.evetech.net/types/98726/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98726/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98726/bp?size=32"
+    },
+    {
+      "typeId": 98749,
+      "name": "Medium Cryonic Synchronizer Blueprint",
+      "group": "Rig Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98749/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98749/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98749/bp?size=32"
+    },
+    {
+      "typeId": 98750,
+      "name": "Large Cryonic Synchronizer Blueprint",
+      "group": "Rig Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98750/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98750/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98750/bp?size=32"
+    },
+    {
+      "typeId": 98751,
+      "name": "Kattar's Modified Medium Cryonic Synchronizer Blueprint",
+      "group": "Rig Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98751/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98751/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98751/bp?size=32"
+    },
+    {
+      "typeId": 98752,
+      "name": "Kattar's Modified Large Cryonic Synchronizer Blueprint",
+      "group": "Rig Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98752/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98752/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98752/bp?size=32"
+    },
+    {
+      "typeId": 98753,
+      "name": "Cryonic Thermal Shield Hardener Blueprint",
+      "group": "Shield Hardener Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98753/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98753/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98753/bp?size=32"
+    },
+    {
+      "typeId": 98754,
+      "name": "Cryonic Thermal Armor Hardener Blueprint",
+      "group": "Armor Hardener Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98754/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98754/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98754/bp?size=32"
+    },
+    {
+      "typeId": 98755,
+      "name": "Cryonic Target Painter Blueprint",
+      "group": "Target Painter Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98755/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98755/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98755/bp?size=32"
+    },
+    {
+      "typeId": 98756,
+      "name": "Cryonic Tracking Computer Blueprint",
+      "group": "Tracking Computer Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98756/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98756/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98756/bp?size=32"
+    },
+    {
+      "typeId": 98757,
+      "name": "Cryonic Missile Guidance Computer Blueprint",
+      "group": "Missile Guidance Computer Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98757/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98757/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98757/bp?size=32"
+    },
+    {
+      "typeId": 98758,
+      "name": "Cryonic Stasis Webifier Blueprint",
+      "group": "Stasis Web Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98758/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98758/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98758/bp?size=32"
+    },
+    {
+      "typeId": 98759,
+      "name": "Cryonic Medium Armor Repairer Blueprint",
+      "group": "Armor Repair Unit Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98759/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98759/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98759/bp?size=32"
+    },
+    {
+      "typeId": 98760,
+      "name": "Cryonic Medium Shield Booster Blueprint",
+      "group": "Shield Booster Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98760/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98760/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98760/bp?size=32"
+    },
+    {
+      "typeId": 98761,
+      "name": "Cryonic Large Shield Booster Blueprint",
+      "group": "Shield Booster Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98761/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98761/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98761/bp?size=32"
+    },
+    {
+      "typeId": 98762,
+      "name": "Cryonic Medium Capacitor Booster Blueprint",
+      "group": "Capacitor Booster Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98762/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98762/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98762/bp?size=32"
+    },
+    {
+      "typeId": 98763,
+      "name": "Cryonic 10MN Afterburner Blueprint",
+      "group": "Propulsion Module Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98763/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98763/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98763/bp?size=32"
+    },
+    {
+      "typeId": 98764,
+      "name": "Cryonic Large Armor Repairer Blueprint",
+      "group": "Armor Repair Unit Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98764/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98764/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98764/bp?size=32"
+    },
+    {
+      "typeId": 98765,
+      "name": "Cryonic X-Large Shield Booster Blueprint",
+      "group": "Shield Booster Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98765/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98765/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98765/bp?size=32"
+    },
+    {
+      "typeId": 98766,
+      "name": "Cryonic Heavy Capacitor Booster Blueprint",
+      "group": "Capacitor Booster Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98766/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98766/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98766/bp?size=32"
+    },
+    {
+      "typeId": 98767,
+      "name": "Cryonic Sensor Booster Blueprint",
+      "group": "Sensor Booster Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98767/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98767/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98767/bp?size=32"
+    },
+    {
+      "typeId": 98768,
+      "name": "Cryonic 100MN Afterburner Blueprint",
+      "group": "Propulsion Module Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/98768/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98768/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98768/bp?size=32"
+    },
+    {
+      "typeId": 98816,
+      "name": "True Sansha 100MN Afterburner",
+      "group": "Propulsion Module",
+      "category": "Module",
+      "volume": 5,
+      "description": "Gives a boost to the maximum velocity of the ship when activated. The thrust that boosts the ship, and the corresponding maximum velocity bonus, are limited by the mass of the ship that uses this module.\n\nNote: Usually fit on Battleships.",
+      "iconUrl": "https://images.evetech.net/types/98816/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98816/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98816/bp?size=32"
+    },
+    {
+      "typeId": 98823,
+      "name": "True Sansha Multispectrum Shield Hardener",
+      "group": "Shield Hardener",
+      "category": "Module",
+      "volume": 5,
+      "mass": 10000,
+      "description": "Boosts shield resistance against all damage types. \n\nPenalty: Using more than one type of this module, or similar modules that affect the same resistance type, will result in a penalty to the boost you get on that type of resistance",
+      "iconUrl": "https://images.evetech.net/types/98823/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98823/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98823/bp?size=32"
+    },
+    {
+      "typeId": 98824,
+      "name": "True Sansha Tracking Enhancer",
+      "group": "Tracking Enhancer",
+      "category": "Module",
+      "volume": 5,
+      "mass": 20,
+      "description": "Enhances the range and improves the tracking speed of turrets.    \n\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.",
+      "iconUrl": "https://images.evetech.net/types/98824/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98824/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98824/bp?size=32"
+    },
+    {
+      "typeId": 98825,
+      "name": "True Sansha Overdrive Injector",
+      "group": "Overdrive Injector System",
+      "category": "Module",
+      "volume": 5,
+      "mass": 50,
+      "description": "This monster unit vastly increases engine power at the expense of cargo capacity.\n\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.",
+      "iconUrl": "https://images.evetech.net/types/98825/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98825/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98825/bp?size=32"
+    },
+    {
+      "typeId": 98826,
+      "name": "True Sansha Small Shield Extender",
+      "group": "Shield Extender",
+      "category": "Module",
+      "volume": 5,
+      "description": "Increases the maximum strength of the shield.",
+      "iconUrl": "https://images.evetech.net/types/98826/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98826/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98826/bp?size=32"
+    },
+    {
+      "typeId": 98827,
+      "name": "True Sansha Medium Shield Extender",
+      "group": "Shield Extender",
+      "category": "Module",
+      "volume": 10,
+      "description": "Increases the maximum strength of the shield.",
+      "iconUrl": "https://images.evetech.net/types/98827/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98827/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98827/bp?size=32"
+    },
+    {
+      "typeId": 98828,
+      "name": "True Sansha Large Shield Extender",
+      "group": "Shield Extender",
+      "category": "Module",
+      "volume": 20,
+      "description": "Increases the maximum strength of the shield.",
+      "iconUrl": "https://images.evetech.net/types/98828/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98828/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98828/bp?size=32"
+    },
+    {
+      "typeId": 98831,
+      "name": "Kattar’s Modified Tracking Disruptor",
+      "group": "Weapon Disruptor",
+      "category": "Module",
+      "volume": 5,
+      "description": "Disrupts the turret range and tracking speed of the target ship. This module can be loaded with scripts to increase its effectiveness in certain areas. \n\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.",
+      "iconUrl": "https://images.evetech.net/types/98831/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/98831/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/98831/bp?size=32"
+    },
+    {
       "typeId": 98845,
       "name": "Imperial Navy Stasis Webifier",
       "group": "Stasis Web",
@@ -104297,6 +104816,86 @@
       "iconUrl": "https://images.evetech.net/types/98846/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/98846/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/98846/bp?size=32"
+    },
+    {
+      "typeId": 99051,
+      "name": "True Sansha Small Shield Extender Blueprint",
+      "group": "Shield Extender Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/99051/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/99051/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/99051/bp?size=32"
+    },
+    {
+      "typeId": 99052,
+      "name": "True Sansha Medium Shield Extender Blueprint",
+      "group": "Shield Extender Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/99052/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/99052/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/99052/bp?size=32"
+    },
+    {
+      "typeId": 99053,
+      "name": "True Sansha Large Shield Extender Blueprint",
+      "group": "Shield Extender Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/99053/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/99053/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/99053/bp?size=32"
+    },
+    {
+      "typeId": 99054,
+      "name": "True Sansha Overdrive Injector Blueprint",
+      "group": "Hull Mods Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/99054/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/99054/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/99054/bp?size=32"
+    },
+    {
+      "typeId": 99055,
+      "name": "True Sansha Tracking Enhancer Blueprint",
+      "group": "Tracking Enhancer Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/99055/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/99055/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/99055/bp?size=32"
+    },
+    {
+      "typeId": 99056,
+      "name": "True Sansha 100MN Afterburner Blueprint",
+      "group": "Propulsion Module Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/99056/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/99056/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/99056/bp?size=32"
+    },
+    {
+      "typeId": 99057,
+      "name": "True Sansha Multispectrum Shield Hardener Blueprint",
+      "group": "Shield Hardener Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/99057/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/99057/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/99057/bp?size=32"
+    },
+    {
+      "typeId": 99058,
+      "name": "Kattar’s Modified Tracking Disruptor Blueprint",
+      "group": "Weapon Disruptor Blueprint",
+      "category": "Blueprint",
+      "volume": 0.01,
+      "iconUrl": "https://images.evetech.net/types/99058/icon?size=32",
+      "renderUrl": "https://images.evetech.net/types/99058/render?size=128",
+      "bpIconUrl": "https://images.evetech.net/types/99058/bp?size=32"
     }
   ]
 }
