@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:04:41.916Z",
+  "generatedAt": "2026-12-11T20:18:40.607Z",
   "types": [
     {
       "typeId": 18,
@@ -63680,7 +63680,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Memory\n\nSecondary Effect: 2% bonus to warp speed\n\nSet Effect: 15% bonus to the strength of all Ascendancy implant secondary effects",
+      "description": "This memory augmentation has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Memory\nSecondary Effect: 2% bonus to warp speed\nSet Effect: 15% bonus to the strength of all Ascendancy implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/33525/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/33525/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/33525/bp?size=32"
@@ -63691,7 +63691,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Intelligence\n\nSecondary Effect: 4% bonus to warp speed\n\nSet Effect: 15% bonus to the strength of all Ascendancy implant secondary effects",
+      "description": "This cybernetic subprocessor has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Intelligence\nSecondary Effect: 4% bonus to warp speed\nSet Effect: 15% bonus to the strength of all Ascendancy implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/33526/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/33526/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/33526/bp?size=32"
@@ -63702,7 +63702,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Charisma\n\nSecondary Effect: 5% bonus to warp speed\n\nSet Effect: 15% bonus to the strength of all Ascendancy implant secondary effects",
+      "description": "This social adaptation chip has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Charisma\nSecondary Effect: 5% bonus to warp speed\nSet Effect: 15% bonus to the strength of all Ascendancy implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/33527/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/33527/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/33527/bp?size=32"
@@ -63713,7 +63713,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Willpower\n\nSecondary Effect: 3% bonus to warp speed\n\nSet Effect: 15% bonus to the strength of all Ascendancy implant secondary effects",
+      "description": "This neural boost has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Willpower\nSecondary Effect: 3% bonus to warp speed\nSet Effect: 15% bonus to the strength of all Ascendancy implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/33528/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/33528/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/33528/bp?size=32"
@@ -63850,7 +63850,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Memory\n\nSecondary Effect: 2% bonus to warp speed\n\nSet Effect: 10% bonus to the strength of all Ascendancy implant secondary effects",
+      "description": "This memory augmentation has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Memory\nSecondary Effect: 2% bonus to warp speed\nSet Effect: 10% bonus to the strength of all Ascendancy implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/33557/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/33557/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/33557/bp?size=32"
@@ -63871,7 +63871,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Intelligence\n\nSecondary Effect: 4% bonus to warp speed\n\nSet Effect: 10% bonus to the strength of all Ascendancy implant secondary effects",
+      "description": "This cybernetic subprocessor has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Intelligence\nSecondary Effect: 4% bonus to warp speed\nSet Effect: 10% bonus to the strength of all Ascendancy implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/33559/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/33559/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/33559/bp?size=32"
@@ -63892,7 +63892,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Charisma\n\nSecondary Effect: 5% bonus to warp speed\n\nSet Effect: 10% bonus to the strength of all Ascendancy implant secondary effects",
+      "description": "This social adaptation chip has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Charisma\nSecondary Effect: 5% bonus to warp speed\nSet Effect: 10% bonus to the strength of all Ascendancy implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/33561/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/33561/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/33561/bp?size=32"
@@ -63913,7 +63913,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Willpower\n\nSecondary Effect: 3% bonus to warp speed\n\nSet Effect: 10% bonus to the strength of all Ascendancy implant secondary effects",
+      "description": "This neural boost has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Willpower\nSecondary Effect: 3% bonus to warp speed\nSet Effect: 10% bonus to the strength of all Ascendancy implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/33563/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/33563/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/33563/bp?size=32"
@@ -86721,7 +86721,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This ocular filter is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Perception\nSecondary Effect: 1% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: -33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This ocular filter is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Perception\nSecondary Effect: 1% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: -33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52674/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52674/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52674/bp?size=32"
@@ -86732,7 +86732,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Memory\n\nSecondary Effect: 1.5% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This memory augmentation is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Memory\nSecondary Effect: 1.5% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52679/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52679/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52679/bp?size=32"
@@ -86743,7 +86743,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Willpower\n\nSecondary Effect: 2% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This neural boost is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Willpower\nSecondary Effect: 2% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52680/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52680/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52680/bp?size=32"
@@ -86754,7 +86754,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Intelligence\n\nSecondary Effect: 2.5% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This cybernetic subprocessor is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Intelligence\nSecondary Effect: 2.5% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52681/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52681/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52681/bp?size=32"
@@ -86765,7 +86765,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Charisma\n\nSecondary Effect: 3% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This social adaptation chip is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +2 bonus to Charisma\nSecondary Effect: 3% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52682/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52682/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52682/bp?size=32"
@@ -86868,7 +86868,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This ocular filter is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Perception\nSecondary Effect: 1.25% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This ocular filter is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Perception\nSecondary Effect: 1.25% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52785/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52785/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52785/bp?size=32"
@@ -86879,7 +86879,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Memory\n\nSecondary Effect: 1.75% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This memory augmentation is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Memory\nSecondary Effect: 1.75% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52786/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52786/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52786/bp?size=32"
@@ -86890,7 +86890,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Willpower\n\nSecondary Effect: 2.25% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This neural boost is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Willpower\nSecondary Effect: 2.25% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52787/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52787/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52787/bp?size=32"
@@ -86901,7 +86901,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Intelligence\n\nSecondary Effect: 2.75% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This cybernetic subprocessor is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Intelligence\nSecondary Effect: 2.75% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52788/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52788/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52788/bp?size=32"
@@ -86912,7 +86912,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Charisma\n\nSecondary Effect: 3.25% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This social adaptation chip is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +3 bonus to Charisma\nSecondary Effect: 3.25% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52789/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52789/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52789/bp?size=32"
@@ -87030,7 +87030,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This ocular filter is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Perception\nSecondary Effect: 1.5% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This ocular filter is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Perception\nSecondary Effect: 1.5% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52917/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52917/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52917/bp?size=32"
@@ -87041,7 +87041,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Memory\n\nSecondary Effect: 2% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This memory augmentation is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Memory\nSecondary Effect: 2% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52918/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52918/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52918/bp?size=32"
@@ -87052,7 +87052,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Intelligence\n\nSecondary Effect: 3% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This cybernetic subprocessor is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Intelligence\nSecondary Effect: 3% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52919/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52919/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52919/bp?size=32"
@@ -87063,7 +87063,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Charisma\n\nSecondary Effect: 3.5% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This social adaptation chip is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Charisma\nSecondary Effect: 3.5% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52920/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52920/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52920/bp?size=32"
@@ -87074,7 +87074,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Willpower\n\nSecondary Effect: 2.5% bonus to maximum damage output of entropic disintegrators\n\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\n\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
+      "description": "This neural boost is listed in the DED inventory as a modification by CONCORD weapons technologists of standard capsuleer implant templates with control routines that mimic methods of enhancing the firepower of reverse-engineered Triglavian weaponry, at the cost of a slower build up to maximum particle stream output.\n\nHowever, persistent rumors among New Eden's capsuleer, transhuman and wirehead communities suggest that the research and development group that created these implants was lead by a Society of Conscious Thought team with special expertise in so-called \"restricted artificial intelligences\". The possibility that these implants are based on RAI technology raises startling questions about the nature of the \"mimesis\" involved in these augmentations.\n\nPrimary Effect: +4 bonus to Willpower\nSecondary Effect: 2.5% bonus to maximum damage output of entropic disintegrators\nTertiary Effect: 0.33% penalty to damage multiplier increase per cycle of entropic disintegrators\nSet Effect: 20% bonus to the strength of all Mimesis implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/52921/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/52921/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/52921/bp?size=32"
@@ -87343,7 +87343,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Memory\n\nSecondary Effect: 2% bonus to shield hitpoints\n\nSet Effect: 10% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Memory\nSecondary Effect: 2% bonus to shield hitpoints\nSet Effect: 10% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53705/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53705/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53705/bp?size=32"
@@ -87354,7 +87354,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Intelligence\n\nSecondary Effect: 4% bonus to shield hitpoints\n\nSet Effect: 10% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Intelligence\nSecondary Effect: 4% bonus to shield hitpoints\nSet Effect: 10% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53706/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53706/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53706/bp?size=32"
@@ -87365,7 +87365,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Charisma\n\nSecondary Effect: 5% bonus to shield hitpoints\n\nSet Effect: 10% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Charisma\nSecondary Effect: 5% bonus to shield hitpoints\nSet Effect: 10% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53707/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53707/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53707/bp?size=32"
@@ -87376,7 +87376,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Willpower\n\nSecondary Effect: 3% bonus to shield hitpoints\n\nSet Effect: 10% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Willpower\nSecondary Effect: 3% bonus to shield hitpoints\nSet Effect: 10% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53708/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53708/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53708/bp?size=32"
@@ -87409,7 +87409,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Memory\n\nSecondary Effect: 2% bonus to shield hitpoints\n\nSet Effect: 15% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Memory\nSecondary Effect: 2% bonus to shield hitpoints\nSet Effect: 15% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53711/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53711/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53711/bp?size=32"
@@ -87420,7 +87420,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Intelligence\n\nSecondary Effect: 4% bonus to shield hitpoints\n\nSet Effect: 15% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Intelligence\nSecondary Effect: 4% bonus to shield hitpoints\nSet Effect: 15% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53712/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53712/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53712/bp?size=32"
@@ -87431,7 +87431,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Charisma\n\nSecondary Effect: 5% bonus to shield hitpoints\n\nSet Effect: 15% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Charisma\nSecondary Effect: 5% bonus to shield hitpoints\nSet Effect: 15% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53713/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53713/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53713/bp?size=32"
@@ -87453,7 +87453,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Willpower\n\nSecondary Effect: 3% bonus to shield hitpoints\n\nSet Effect: 15% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Willpower\nSecondary Effect: 3% bonus to shield hitpoints\nSet Effect: 15% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53715/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53715/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53715/bp?size=32"
@@ -87606,7 +87606,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Memory\n\nSecondary Effect: 2% bonus to shield hitpoints\n\nSet Effect: 2.5% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Memory\nSecondary Effect: 2% bonus to shield hitpoints\nSet Effect: 2.5% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53854/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53854/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53854/bp?size=32"
@@ -87617,7 +87617,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Willpower\n\nSecondary Effect: 3% bonus to shield hitpoints\n\nSet Effect: 2.5% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Willpower\nSecondary Effect: 3% bonus to shield hitpoints\nSet Effect: 2.5% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53855/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53855/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53855/bp?size=32"
@@ -87628,7 +87628,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Intelligence\n\nSecondary Effect: 4% bonus to shield hitpoints\n\nSet Effect: 2.5% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Intelligence\nSecondary Effect: 4% bonus to shield hitpoints\nSet Effect: 2.5% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53856/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53856/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53856/bp?size=32"
@@ -87639,7 +87639,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Charisma\n\nSecondary Effect: 5% bonus to shield hitpoints\n\nSet Effect: 2.5% bonus to the strength of all Nirvana implant secondary effects",
+      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Charisma\nSecondary Effect: 5% bonus to shield hitpoints\nSet Effect: 2.5% bonus to the strength of all Nirvana implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53857/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53857/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53857/bp?size=32"
@@ -87721,7 +87721,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Memory\n\nSecondary Effect: 1.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 15% bonus to the strength of all Savior implant secondary effects",
+      "description": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Memory\nSecondary Effect: 1.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 15% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53891/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53891/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53891/bp?size=32"
@@ -87732,7 +87732,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Willpower\n\nSecondary Effect: 2% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 15% bonus to the strength of all Savior implant secondary effects",
+      "description": "This neural boost has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Willpower\nSecondary Effect: 2% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 15% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53892/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53892/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53892/bp?size=32"
@@ -87743,7 +87743,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \n\nPrimary Effect: +4 Bonus to Intelligence\n\nSecondary Effect: 2.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 15% bonus to the strength of all Savior implant secondary effects",
+      "description": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \n\nPrimary Effect: +4 Bonus to Intelligence\nSecondary Effect: 2.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 15% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53893/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53893/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53893/bp?size=32"
@@ -87754,7 +87754,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Charisma\n\nSecondary Effect: 3% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 15% bonus to the strength of all Savior implant secondary effects",
+      "description": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Charisma\nSecondary Effect: 3% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 15% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53894/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53894/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53894/bp?size=32"
@@ -87787,7 +87787,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Memory\n\nSecondary Effect: 1.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 10% bonus to the strength of all Savior implant secondary effects",
+      "description": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Memory\nSecondary Effect: 1.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 10% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53897/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53897/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53897/bp?size=32"
@@ -87798,7 +87798,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Willpower\n\nSecondary Effect: 2% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 10% bonus to the strength of all Savior implant secondary effects",
+      "description": "This neural boost has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Willpower\nSecondary Effect: 2% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 10% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53898/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53898/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53898/bp?size=32"
@@ -87809,7 +87809,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \n\nPrimary Effect: +3 Bonus to Intelligence\n\nSecondary Effect: 2.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 10% bonus to the strength of all Savior implant secondary effects",
+      "description": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \n\nPrimary Effect: +3 Bonus to Intelligence\nSecondary Effect: 2.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 10% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53899/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53899/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53899/bp?size=32"
@@ -87820,7 +87820,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Charisma\n\nSecondary Effect: 3% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 10% bonus to the strength of all Savior implant secondary effects",
+      "description": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Charisma\nSecondary Effect: 3% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 10% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53900/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53900/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53900/bp?size=32"
@@ -87853,7 +87853,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Memory\n\nSecondary Effect: 1.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 2.5% bonus to the strength of all Savior implant secondary effects",
+      "description": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Memory\nSecondary Effect: 1.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 2.5% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53903/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53903/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53903/bp?size=32"
@@ -87864,7 +87864,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Willpower\n\nSecondary Effect: 2% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 2.5% bonus to the strength of all Savior implant secondary effects",
+      "description": "This neural boost has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Willpower\nSecondary Effect: 2% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 2.5% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53904/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53904/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53904/bp?size=32"
@@ -87875,7 +87875,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \n\nPrimary Effect: +2 Bonus to Intelligence\n\nSecondary Effect: 2.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 2.5% bonus to the strength of all Savior implant secondary effects",
+      "description": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \n\nPrimary Effect: +2 Bonus to Intelligence\nSecondary Effect: 2.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 2.5% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53905/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53905/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53905/bp?size=32"
@@ -87886,7 +87886,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Charisma\n\nSecondary Effect: 3% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 2.5% bonus to the strength of all Savior implant secondary effects",
+      "description": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Charisma\nSecondary Effect: 3% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\nSet Effect: 2.5% bonus to the strength of all Savior implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/53906/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/53906/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/53906/bp?size=32"
@@ -88205,7 +88205,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Memory\n\nSecondary Effect: 1.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 15% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This memory augmentation has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Memory\nSecondary Effect: 1.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 15% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54393/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54393/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54393/bp?size=32"
@@ -88216,7 +88216,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Willpower\n\nSecondary Effect: 2% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 15% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This neural boost has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Willpower\nSecondary Effect: 2% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 15% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54394/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54394/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54394/bp?size=32"
@@ -88227,7 +88227,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor has been modified by Guristas scientists for use by their elite officers. \n\nPrimary Effect: +4 Bonus to Intelligence\n\nSecondary Effect: 2.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 15% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This cybernetic subprocessor has been modified by Guristas scientists for use by their elite officers. \n\nPrimary Effect: +4 Bonus to Intelligence\nSecondary Effect: 2.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 15% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54395/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54395/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54395/bp?size=32"
@@ -88238,7 +88238,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Charisma\n\nSecondary Effect: 3% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 15% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This social adaptation chip has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Charisma\nSecondary Effect: 3% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 15% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54396/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54396/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54396/bp?size=32"
@@ -88271,7 +88271,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Memory\n\nSecondary Effect: 1.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 10% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This memory augmentation has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Memory\nSecondary Effect: 1.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 10% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54399/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54399/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54399/bp?size=32"
@@ -88282,7 +88282,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Willpower\n\nSecondary Effect: 2% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 10% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This neural boost has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Willpower\nSecondary Effect: 2% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 10% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54400/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54400/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54400/bp?size=32"
@@ -88293,7 +88293,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor has been modified by Guristas scientists for use by their elite officers. \n\nPrimary Effect: +3 Bonus to Intelligence\n\nSecondary Effect: 2.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 10% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This cybernetic subprocessor has been modified by Guristas scientists for use by their elite officers. \n\nPrimary Effect: +3 Bonus to Intelligence\nSecondary Effect: 2.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 10% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54401/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54401/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54401/bp?size=32"
@@ -88304,7 +88304,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Charisma\n\nSecondary Effect: 3% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 10% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This social adaptation chip has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Charisma\nSecondary Effect: 3% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 10% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54402/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54402/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54402/bp?size=32"
@@ -88337,7 +88337,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Memory\n\nSecondary Effect: 1.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 2.5% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This memory augmentation has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Memory\nSecondary Effect: 1.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 2.5% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54405/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54405/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54405/bp?size=32"
@@ -88348,7 +88348,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Willpower\n\nSecondary Effect: 2% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 2.5% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This neural boost has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Willpower\nSecondary Effect: 2% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 2.5% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54406/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54406/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54406/bp?size=32"
@@ -88359,7 +88359,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor has been modified by Guristas scientists for use by their elite officers. \n\nPrimary Effect: +2 Bonus to Intelligence\n\nSecondary Effect: 2.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 2.5% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This cybernetic subprocessor has been modified by Guristas scientists for use by their elite officers. \n\nPrimary Effect: +2 Bonus to Intelligence\nSecondary Effect: 2.5% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 2.5% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54407/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54407/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54407/bp?size=32"
@@ -88370,7 +88370,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Charisma\n\nSecondary Effect: 3% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\n\nSet Effect: 2.5% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
+      "description": "This social adaptation chip has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +2 Bonus to Charisma\nSecondary Effect: 3% bonus to drone tracking speed, drone optimal range, drone falloff range, missile flight time, and missile explosion velocity\nSet Effect: 2.5% bonus to the strength of all Hydra implant secondary effects\n\nNote: Has no effect on fighters",
       "iconUrl": "https://images.evetech.net/types/54408/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/54408/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/54408/bp?size=32"
@@ -90003,7 +90003,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Memory\n\nSecondary Effect: 2% reduction to capacitor recharge time\n\nSet Effect: 2.5% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Memory\nSecondary Effect: 2% reduction to capacitor recharge time\nSet Effect: 2.5% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57111/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57111/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57111/bp?size=32"
@@ -90014,7 +90014,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Willpower\n\nSecondary Effect: 3% reduction to capacitor recharge time\n\nSet Effect: 2.5% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Willpower\nSecondary Effect: 3% reduction to capacitor recharge time\nSet Effect: 2.5% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57112/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57112/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57112/bp?size=32"
@@ -90025,7 +90025,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Intelligence\n\nSecondary Effect: 4% reduction to capacitor recharge time\n\nSet Effect: 2.5% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Intelligence\nSecondary Effect: 4% reduction to capacitor recharge time\nSet Effect: 2.5% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57113/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57113/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57113/bp?size=32"
@@ -90036,7 +90036,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Charisma\n\nSecondary Effect: 5% reduction to capacitor recharge time\n\nSet Effect: 2.5% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Charisma\nSecondary Effect: 5% reduction to capacitor recharge time\nSet Effect: 2.5% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57114/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57114/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57114/bp?size=32"
@@ -90069,7 +90069,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Memory\n\nSecondary Effect: 2% reduction to capacitor recharge time\n\nSet Effect: 10% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Memory\nSecondary Effect: 2% reduction to capacitor recharge time\nSet Effect: 10% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57118/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57118/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57118/bp?size=32"
@@ -90080,7 +90080,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Willpower\n\nSecondary Effect: 3% reduction to capacitor recharge time\n\nSet Effect: 10% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Willpower\nSecondary Effect: 3% reduction to capacitor recharge time\nSet Effect: 10% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57119/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57119/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57119/bp?size=32"
@@ -90091,7 +90091,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Intelligence\n\nSecondary Effect: 4% reduction to capacitor recharge time\n\nSet Effect: 10% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Intelligence\nSecondary Effect: 4% reduction to capacitor recharge time\nSet Effect: 10% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57120/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57120/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57120/bp?size=32"
@@ -90102,7 +90102,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Charisma\n\nSecondary Effect: 5% reduction to capacitor recharge time\n\nSet Effect: 10% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +3 bonus to Charisma\nSecondary Effect: 5% reduction to capacitor recharge time\nSet Effect: 10% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57121/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57121/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57121/bp?size=32"
@@ -90135,7 +90135,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Memory\n\nSecondary Effect: 2% reduction to capacitor recharge time\n\nSet Effect: 15% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Memory\nSecondary Effect: 2% reduction to capacitor recharge time\nSet Effect: 15% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57124/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57124/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57124/bp?size=32"
@@ -90146,7 +90146,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Willpower\n\nSecondary Effect: 3% reduction to capacitor recharge time\n\nSet Effect: 15% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This neural boost implant appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Willpower\nSecondary Effect: 3% reduction to capacitor recharge time\nSet Effect: 15% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57125/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57125/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57125/bp?size=32"
@@ -90157,7 +90157,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Intelligence\n\nSecondary Effect: 4% reduction to capacitor recharge time\n\nSet Effect: 15% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This cybernetic subprocessor appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Intelligence\nSecondary Effect: 4% reduction to capacitor recharge time\nSet Effect: 15% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57126/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57126/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57126/bp?size=32"
@@ -90168,7 +90168,7 @@
       "group": "Cyberimplant",
       "category": "Implant",
       "volume": 1,
-      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Charisma\n\nSecondary Effect: 5% reduction to capacitor recharge time\n\nSet Effect: 15% bonus to the strength of all Rapture implant secondary effects",
+      "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Charisma\nSecondary Effect: 5% reduction to capacitor recharge time\nSet Effect: 15% bonus to the strength of all Rapture implant secondary effects",
       "iconUrl": "https://images.evetech.net/types/57127/icon?size=32",
       "renderUrl": "https://images.evetech.net/types/57127/render?size=128",
       "bpIconUrl": "https://images.evetech.net/types/57127/bp?size=32"
