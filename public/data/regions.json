@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:17:56.476Z",
+  "generatedAt": "2026-12-12T19:06:26.738Z",
   "regions": [
     {
       "regionId": 11000001,
@@ -636,7 +636,7 @@
       "buildSystemName": "XF-TQL",
       "buildSystemSecurity": -0.011665,
       "costIndex": 0.0014,
-      "reactionCostIndex": 0.0406,
+      "reactionCostIndex": 0.0417,
       "marketSystemId": 30004552
     },
     {
@@ -995,9 +995,9 @@
       "regionId": 10000032,
       "name": "Sinq Laison",
       "securityClass": "highsec",
-      "buildSystemId": 30002709,
-      "buildSystemName": "Auberulle",
-      "buildSystemSecurity": 0.83441,
+      "buildSystemId": 30002639,
+      "buildSystemName": "Adreland",
+      "buildSystemSecurity": 0.872502,
       "costIndex": 0.0014,
       "reactionCostIndex": 0.0014,
       "marketSystemId": 30002659
@@ -1251,7 +1251,7 @@
       "buildSystemId": 30100000,
       "buildSystemName": "Zarzakh",
       "buildSystemSecurity": -1,
-      "costIndex": 0.0301,
+      "costIndex": 0.0303,
       "reactionCostIndex": 0.0014,
       "marketSystemId": 30100000
     }
