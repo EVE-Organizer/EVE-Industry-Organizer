@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:45:26.126Z",
+  "generatedAt": "2026-12-20T09:49:52.204Z",
   "regions": [
     {
       "regionId": 11000001,
@@ -830,9 +830,9 @@
       "regionId": 10000042,
       "name": "Metropolis",
       "securityClass": "highsec",
-      "buildSystemId": 30003379,
-      "buildSystemName": "Aldilur",
-      "buildSystemSecurity": 0.909469,
+      "buildSystemId": 30033410,
+      "buildSystemName": "Erego",
+      "buildSystemSecurity": 0.928317,
       "costIndex": 0.0014,
       "reactionCostIndex": 0.0014,
       "marketSystemId": 30002053
@@ -995,9 +995,9 @@
       "regionId": 10000032,
       "name": "Sinq Laison",
       "securityClass": "highsec",
-      "buildSystemId": 30002709,
-      "buildSystemName": "Auberulle",
-      "buildSystemSecurity": 0.83441,
+      "buildSystemId": 30002712,
+      "buildSystemName": "Alillere",
+      "buildSystemSecurity": 0.847828,
       "costIndex": 0.0014,
       "reactionCostIndex": 0.0014,
       "marketSystemId": 30002659
@@ -1251,7 +1251,7 @@
       "buildSystemId": 30100000,
       "buildSystemName": "Zarzakh",
       "buildSystemSecurity": -1,
-      "costIndex": 0.0306,
+      "costIndex": 0.0314,
       "reactionCostIndex": 0.0014,
       "marketSystemId": 30100000
     }
