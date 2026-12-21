@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:49:52.204Z",
+  "generatedAt": "2026-12-21T11:22:41.963Z",
   "regions": [
     {
       "regionId": 11000001,
@@ -636,7 +636,7 @@
       "buildSystemName": "XF-TQL",
       "buildSystemSecurity": -0.011665,
       "costIndex": 0.0014,
-      "reactionCostIndex": 0.0489,
+      "reactionCostIndex": 0.0487,
       "marketSystemId": 30004552
     },
     {
@@ -830,9 +830,9 @@
       "regionId": 10000042,
       "name": "Metropolis",
       "securityClass": "highsec",
-      "buildSystemId": 30033410,
-      "buildSystemName": "Erego",
-      "buildSystemSecurity": 0.928317,
+      "buildSystemId": 30003379,
+      "buildSystemName": "Aldilur",
+      "buildSystemSecurity": 0.909469,
       "costIndex": 0.0014,
       "reactionCostIndex": 0.0014,
       "marketSystemId": 30002053
@@ -896,12 +896,12 @@
       "regionId": 10000059,
       "name": "Paragon Soul",
       "securityClass": "nullsec",
-      "buildSystemId": 30004683,
-      "buildSystemName": "S-KU8B",
-      "buildSystemSecurity": -0.03065,
+      "buildSystemId": 30004681,
+      "buildSystemName": "8Q-UYU",
+      "buildSystemSecurity": -0.016629,
       "costIndex": 0.0014,
-      "reactionCostIndex": 0.0014,
-      "marketSystemId": 30004683
+      "reactionCostIndex": 0.0102,
+      "marketSystemId": 30004681
     },
     {
       "regionId": 10000063,
@@ -1251,7 +1251,7 @@
       "buildSystemId": 30100000,
       "buildSystemName": "Zarzakh",
       "buildSystemSecurity": -1,
-      "costIndex": 0.0314,
+      "costIndex": 0.0307,
       "reactionCostIndex": 0.0014,
       "marketSystemId": 30100000
     }
