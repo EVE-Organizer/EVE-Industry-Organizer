@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:04:27.646Z",
+  "generatedAt": "2026-12-25T11:15:16.937Z",
   "regions": [
     {
       "regionId": 11000001,
@@ -423,12 +423,12 @@
       "regionId": 10000060,
       "name": "Delve",
       "securityClass": "nullsec",
-      "buildSystemId": 30004706,
-      "buildSystemName": "UHKL-N",
-      "buildSystemSecurity": -0.005241,
+      "buildSystemId": 30004709,
+      "buildSystemName": "KFIE-Z",
+      "buildSystemSecurity": -0.003493,
       "costIndex": 0.0014,
       "reactionCostIndex": 0.0014,
-      "marketSystemId": 30004706
+      "marketSystemId": 30004709
     },
     {
       "regionId": 10000001,
@@ -636,7 +636,7 @@
       "buildSystemName": "XF-TQL",
       "buildSystemSecurity": -0.011665,
       "costIndex": 0.0014,
-      "reactionCostIndex": 0.0483,
+      "reactionCostIndex": 0.0482,
       "marketSystemId": 30004552
     },
     {
@@ -900,7 +900,7 @@
       "buildSystemName": "8Q-UYU",
       "buildSystemSecurity": -0.016629,
       "costIndex": 0.0014,
-      "reactionCostIndex": 0.0103,
+      "reactionCostIndex": 0.0017,
       "marketSystemId": 30004681
     },
     {
@@ -1251,7 +1251,7 @@
       "buildSystemId": 30100000,
       "buildSystemName": "Zarzakh",
       "buildSystemSecurity": -1,
-      "costIndex": 0.0318,
+      "costIndex": 0.0315,
       "reactionCostIndex": 0.0014,
       "marketSystemId": 30100000
     }
